@@ -42,3 +42,13 @@ These are proposed demo checks, not a claim that the payment flow was tested end
 
 This repository is a portfolio case study, not an installable copy of the marketplace. It contains no client source code, database exports, credentials, or customer records.
 
+## Project Visuals
+
+### Marketplace Workflow
+![Workflow](ShipItEasy-Workflow.png)
+
+### Technical Architecture
+![Architecture](ShipItEasy-Architecture.png)
+
+### Access Validation Scenarios
+![Validation](ShipItEasy-Access-Scenarios.png)
