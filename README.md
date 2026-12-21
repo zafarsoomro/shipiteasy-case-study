@@ -1,4 +1,4 @@
-﻿# ShipItEasy: WordPress marketplace case study
+# ShipItEasy: WordPress marketplace case study
 
 **My role:** WordPress / PHP development  
 **Stack:** WordPress, WooCommerce, PHP, Stripe, PayPal
@@ -37,6 +37,20 @@ Use one fictional shipment and two fictional carrier accounts:
 | Different carrier, even after payment | Contact details stay hidden |
 
 These are proposed demo checks, not a claim that the payment flow was tested end to end.
+
+## Independent PHP code example
+
+The [contact-access policy and tests](examples/contact-access/) are a newly written, standalone illustration of the marketplace access rule, not original client code. They require PHP 8.2+ and no dependencies.
+
+Run from the repository root:
+
+```sh
+php examples/contact-access/test.php
+```
+
+The sample denies contact access unless the authenticated user is the recorded winning carrier and the **current, confirmed commission records for both parties** match that shipment and their respective payer IDs. The tests cover guest and unrelated accounts, missing or failed payments, refunds, wrong shipment/payer, invalid IDs and the successful scenario.
+
+In a real WordPress application, resolve the authenticated user on the server (for example, using `get_current_user_id()`), load trusted listing and commission records, and check this rule before returning any sensitive fields through templates, REST endpoints or AJAX. Only verified payment-provider events should update payment status; replay protection and transactional persistence belong in that integration layer. This example does not process webhooks, make payments, store personal records or claim end-to-end testing of the original client site.
 
 ## Repository scope
 

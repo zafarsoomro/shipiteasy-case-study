@@ -1,3 +1,10 @@
 /*
 !/README.md
 !/.gitignore
+# Whitelist only the independently written code sample.
+!/examples/
+/examples/*
+!/examples/contact-access/
+/examples/contact-access/*
+!/examples/contact-access/ContactAccessPolicy.php
+!/examples/contact-access/test.php
