@@ -11,6 +11,33 @@ ShipItEasy connects people who need to move a shipment with carriers who can bid
 
 The live website provides a public view of the transport marketplace. The source example in this repository is an independent demonstration, not the production system.
 
+## Test-site workflow screenshots
+
+Actual screens from a fictional, explicitly labeled test shipment on ShipItEasy. The shipper created the Tampa-to-Orlando request and the approved test carrier placed a **$180 pending bid**. No bid was accepted, no shipping took place, and no payment was made. These screenshots contain only demo data and the displayed test account name.
+
+| Shipper dashboard | Carrier dashboard |
+| --- | --- |
+| ![Shipper dashboard with a fictional open request](docs/screenshots/ShipItEasy-03-Shipper-Dashboard.jpg) | ![Carrier dashboard with the same fictional request](docs/screenshots/ShipItEasy-05-Carrier-Dashboard.jpg) |
+| **Request and route details** | **Submitted pending bid** |
+| ![Request details and Google Maps route options](docs/screenshots/ShipItEasy-04-Request-Details.jpg) | ![Carrier's $180 pending test bid](docs/screenshots/ShipItEasy-07-Carrier-Pending-Bid.jpg) |
+
+<details>
+<summary>View the request and bid forms</summary>
+
+### Create shipment request
+![Pickup section and driver requirements](docs/screenshots/ShipItEasy-01-Create-Request.jpg)
+
+### Shipment options
+![Dimensions, weight, category and test-only description](docs/screenshots/ShipItEasy-02-Shipment-Options.jpg)
+
+### Place a bid
+![Bid form with amount, tiered commission preview and pickup/dropoff dates](docs/screenshots/ShipItEasy-06-Test-Bid-Form.jpg)
+
+</details>
+
+The demonstration verifies the request and bid workflow up to pending status. The independent contact-access code example and tests below document the distinct payment-gated access logic.
+
+
 ## The workflow
 
 1. A shipper posts a shipment and eligible carriers place bids.
