@@ -8,3 +8,16 @@
 /examples/contact-access/*
 !/examples/contact-access/ContactAccessPolicy.php
 !/examples/contact-access/test.php
+
+# Whitelist only verified, fictional test-site screenshot assets.
+!/docs/
+/docs/*
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/ShipItEasy-01-Create-Request.jpg
+!/docs/screenshots/ShipItEasy-02-Shipment-Options.jpg
+!/docs/screenshots/ShipItEasy-03-Shipper-Dashboard.jpg
+!/docs/screenshots/ShipItEasy-04-Request-Details.jpg
+!/docs/screenshots/ShipItEasy-05-Carrier-Dashboard.jpg
+!/docs/screenshots/ShipItEasy-06-Test-Bid-Form.jpg
+!/docs/screenshots/ShipItEasy-07-Carrier-Pending-Bid.jpg
