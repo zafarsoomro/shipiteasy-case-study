@@ -5,6 +5,12 @@
 
 ShipItEasy connects people who need to move a shipment with carriers who can bid on the job. The marketplace collects a commission; it does not collect the full shipping price. The key feature I worked on was deciding when the winning carrier could see the shipper's contact details.
 
+## Live demo
+
+[Visit the public ShipItEasy marketplace](https://shipiteasy.net/).
+
+The live website provides a public view of the transport marketplace. The source example in this repository is an independent demonstration, not the production system.
+
 ## The workflow
 
 1. A shipper posts a shipment and eligible carriers place bids.
